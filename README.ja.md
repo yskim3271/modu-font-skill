@@ -1,6 +1,12 @@
 <p align="center"><a href="README.md">English</a> · <a href="README.ko.md">한국어</a> · <b>日本語</b></p>
 
-<p align="center"><img src="docs/images/hero.ja.png" alt="参考画像 → 生成AIが書いたシート → 完成したフォント(Regular・Bold)" width="900"></p>
+<p align="center"><img src="docs/images/hero.ja.png" alt="見本画像 → AI字形シート → ベクター輪郭 → 完成フォント(Regular・Bold)" width="900"></p>
+
+<p align="center">
+  <b><a href="https://yskim3271.github.io/modu-font-skill/">インタラクティブデモを見る ↗</a></b> ·
+  <a href="https://yskim3271.github.io/modu-font-skill/updates.html">アップデート履歴 (v0.7.2)</a> ·
+  <a href="https://github.com/yskim3271/modu-font-skill/releases/download/fonts-v1.100/ModuDunggeulPen-1.100.zip">モドゥ丸ペン TTF ダウンロード</a>
+</p>
 
 # modu-font
 

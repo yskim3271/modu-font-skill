@@ -1,6 +1,12 @@
 <p align="center"><b>English</b> · <a href="README.ko.md">한국어</a> · <a href="README.ja.md">日本語</a></p>
 
-<p align="center"><img src="docs/images/hero.en.png" alt="Reference image → sheets written by generative AI → finished font (Regular and Bold)" width="900"></p>
+<p align="center"><img src="docs/images/hero.en.png" alt="Reference sample → AI glyph sheet → Vector outlines → Installable Regular & Bold TTF" width="900"></p>
+
+<p align="center">
+  <b><a href="https://yskim3271.github.io/modu-font-skill/">Live Interactive Demo ↗</a></b> ·
+  <a href="https://yskim3271.github.io/modu-font-skill/updates.html">Updates (v0.7.2)</a> ·
+  <a href="https://github.com/yskim3271/modu-font-skill/releases/download/fonts-v1.100/ModuDunggeulPen-1.100.zip">Download Modu Dunggeul Pen TTF</a>
+</p>
 
 # modu-font
 

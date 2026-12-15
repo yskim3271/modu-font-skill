@@ -1,6 +1,12 @@
 <p align="center"><a href="README.md">English</a> · <b>한국어</b> · <a href="README.ja.md">日本語</a></p>
 
-<p align="center"><img src="docs/images/hero.png" alt="참고 이미지 → 생성형 AI가 쓴 시트 → 완성된 폰트(보통·굵게)" width="900"></p>
+<p align="center"><img src="docs/images/hero.png" alt="이미지 견본 → AI 글자판 생성 → 윤곽선 벡터 변환 → 완성된 폰트(Regular·Bold)" width="900"></p>
+
+<p align="center">
+  <b><a href="https://yskim3271.github.io/modu-font-skill/">인터랙티브 데모 보기 ↗</a></b> ·
+  <a href="https://yskim3271.github.io/modu-font-skill/updates.html">업데이트 내역 (v0.7.2)</a> ·
+  <a href="https://github.com/yskim3271/modu-font-skill/releases/download/fonts-v1.100/ModuDunggeulPen-1.100.zip">모두의 둥글펜 TTF 받기</a>
+</p>
 
 # 모두의 폰트 (modu-font)
 
